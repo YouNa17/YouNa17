@@ -1,16 +1,38 @@
-## Hi there 👋
+# Yuna Nagaya Portfolio
 
-<!--
-**YouNa17/YouNa17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 自己紹介
 
-Here are some ideas to get you started:
+エンジニアスクールにてWebアプリケーション開発を学び、現在はフルスタックエンジニアを目指して学習しています。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 技術スタック
+
+### Frontend
+React.js / Next.js / TypeScript / JavaScript / HTML / CSS / Tailwind CSS
+
+### Backend
+Node.js / Express / Python / FastAPI / REST API
+
+### Database
+PostgreSQL / MySQL  
+Prisma / SQLAlchemy / Alembic / Pydantic
+
+### Tools
+Docker / Git / GitHub / Firebase
+
+### Testing / Code Quality
+ESLint / Prettier / Ruff / Vitest / Pytest
+
+### API / Services
+OpenAI API
+
+---
+
+## Projects
+
+- そだちきゅ（環境行動促進アプリ / バックエンド・LLM機能・テスト・認証認可担当）
+- いまここごはんコンシェルジュ（LINE外食提案アプリ / UI設計・LINEデザイン担当）
+- 読書管理アプリ（バックエンド担当）
+
+※詳細は各リポジトリをご覧ください
